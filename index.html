@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siafa Fahmbulleh | ICT Systems Specialist</title>
+<style>
+
+:root {
+
+    --bg: linear-gradient(135deg, #1f3a5f, #3a7bd5);
+
+    --glass: rgba(255,255,255,0.12);
+
+    --text: #ffffff;
+
+}
+
+body {
+
+    margin: 0;
+
+    font-family: 'Segoe UI', sans-serif;
+
+    background: var(--bg);
+
+    color: var(--text);
+
+}
+
+/* Glass UI */
+
+.glass {
+
+    background: var(--glass);
+
+    backdrop-filter: blur(18px);
+
+    -webkit-backdrop-filter: blur(18px);
+
+    border-radius: 15px;
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+
+}
+
+/* Layout */
+
+.container {
+
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 20px;
+
+}
+
+/* Header */
+
+header {
+
+    text-align: center;
+
+    padding: 50px 20px 30px;
+
+}
+
+header h1 {
+
+    margin: 0;
+
+    font-size: 2.7rem;
+
+}
+
+header p {
+
+    margin: 5px 0;
+
+    opacity: 0.9;
+
+}
+
+/* Button */
+
+.btn {
+
+    display: inline-block;
+
+    margin-top: 12px;
+
+    padding: 10px 18px;
+
+    background: rgba(255,255,255,0.25);
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+}
+
+/* Grid */
+
+.grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 20px;
+
+}
+
+@media (min-width: 768px) {
+
+    .grid {
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+}
+
+/* Typography */
+
+h2 {
+
+    margin-top: 0;
+
+}
+
+ul {
+
+    padding-left: 20px;
+
+}
+
+li {
+
+    margin-bottom: 6px;
+
+}
+
+/* Toggle */
+
+.toggle {
+
+    position: fixed;
+
+    top: 15px;
+
+    right: 15px;
+
+    cursor: pointer;
+
+    padding: 8px 12px;
+
+    border-radius: 8px;
+
+    background: rgba(0,0,0,0.3);
+
+}
+
+/* Footer */
+
+footer {
+
+    text-align: center;
+
+    padding: 20px;
+
+    opacity: 0.8;
+
+}
+</style>
+</head>
+<body>
+<div class="toggle" onclick="toggleMode()">🌙</div>
+<header>
+<h1>Siafa Fahmbulleh</h1>
+<p>Cedar Rapids, IA, USA</p>
+<p>wefland@outlook.com • +1 (319) 412-7151</p>
+<a href="resume.pdf" class="btn">Download CV</a>
+</header>
+<div class="container">
+<div class="glass">
+<h2>About Me</h2>
+<p>
+
+Enthusiastic IT professional with 5+ years of experience in desktop support, incident management, and customer-focused service delivery. Skilled in ServiceNow and ITIL-based workflows, with a strong track record of improving efficiency and user satisfaction through effective troubleshooting and communication.
+</p>
+<p>
+
+I bring extensive experience across enterprise IT environments, infrastructure support, and system implementation, including healthcare and international deployments. Currently pursuing a Bachelor’s degree in Cybersecurity, with certifications in CompTIA A+, Network+, Security+, and CAPM.
+</p>
+<p>
+
+Driven by continuous improvement, I aim to advance in cybersecurity and IT management while contributing to mission-critical systems in global and high-impact environments.
+</p>
+</div>
+<div class="glass">
+<h2>Professional Summary</h2>
+<p>
+
+Information Technology professional with 10+ years of experience in systems engineering, IT infrastructure, and humanitarian disaster response operations. Proven ability to design, deploy, and maintain ICT systems across enterprise and emergency environments.
+</p>
+</div>
+<div class="glass">
+<h2>Professional Experience</h2>
+<p><b>IT Support Consultant</b> — UIHC (2024 – Present)</p>
+<ul>
+<li>Provide Tier 2/3 support across enterprise healthcare environments</li>
+<li>Deploy and manage endpoints using SCCM and MDM</li>
+<li>Support IT project implementations and system rollouts</li>
+<li>Ensure HIPAA compliance and enterprise security</li>
+</ul>
+<p><b>VoIP Project Consultant</b> — UIHC / Randstad</p>
+<ul>
+<li>Supported enterprise VoIP deployment and migration</li>
+<li>Configured endpoints and assisted system cutovers</li>
+</ul>
+<p><b>Network Implementation Program Manager</b> — C4 Technical Services</p>
+<ul>
+<li>Led multi-site network deployments</li>
+<li>Coordinated engineers, vendors, and contractors</li>
+</ul>
+<p><b>Systems Engineer</b> — Nordstrom</p>
+<ul>
+<li>Designed and deployed IT systems</li>
+<li>Led international projects in Jamaica and Colombia</li>
+</ul>
+</div>
+<div class="glass">
+<h2>Humanitarian Experience</h2>
+<ul>
+<li>American Red Cross – Disaster Services Technology</li>
+<li>ICT deployment in disaster response environments</li>
+<li>Field communications and emergency systems support</li>
+</ul>
+</div>
+<div class="grid">
+<div class="glass">
+<h2>Education</h2>
+<ul>
+<li>B.S. Cybersecurity (WGU – 2026)</li>
+<li>A.A.S. Networking & Systems Administration</li>
+</ul>
+</div>
+<div class="glass">
+<h2>Certifications</h2>
+<ul>
+<li>CAPM</li>
+<li>CompTIA A+, Network+, Security+</li>
+<li>Project+, Data+, Linux</li>
+</ul>
+</div>
+<div class="glass">
+<h2>Technical Skills</h2>
+<ul>
+<li>Systems Deployment & Infrastructure</li>
+<li>Networking & Troubleshooting</li>
+<li>Windows, macOS, Linux</li>
+<li>SCCM, MDM, ITSM Tools</li>
+</ul>
+</div>
+<div class="glass">
+<h2>Core Strengths</h2>
+<ul>
+<li>System Implementation</li>
+<li>Disaster Response IT</li>
+<li>Project Coordination</li>
+<li>Cross-functional Collaboration</li>
+</ul>
+</div>
+</div>
+</div>
+<footer>
+<p>© 2026 Siafa Fahmbulleh • ICT Systems & Implementation Specialist • Available for international opportunities</p>
+</footer>
+<script>
+
+function toggleMode() {
+
+    document.body.style.background =
+
+        document.body.style.background === "black"
+
+        ? "linear-gradient(135deg, #1f3a5f, #3a7bd5)"
+
+        : "black";
+
+}
+</script>
+</body>
+</html>
+ 
